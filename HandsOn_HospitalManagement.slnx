@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ClassLibrary/ClassLibrary.csproj" Id="7c4e6702-a962-4203-bf90-7c9441f2fc02" />
+  <Project Path="HandsOn_HospitalManagement/HandsOn_HospitalManagement.csproj" />
+</Solution>
